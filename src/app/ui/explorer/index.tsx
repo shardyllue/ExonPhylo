@@ -1,0 +1,35 @@
+import type { ProjectInterface } from "../../interface/project";
+import styles from "./style.module.css";
+
+
+
+interface ExplorerProps{
+    projects: Array<ProjectInterface>
+    selectedProject: number
+    setSelectedProject: (a: number) => void
+}
+
+const Explorer = (props: ExplorerProps) => {
+    return <>
+        <div className={styles.explorer}>
+            {props.projects.map(p => (
+                <div 
+                    key={p.id}
+                    className={p.id === props.selectedProject ? styles.selectedProject : styles.project}
+                    onClick={() => props.setSelectedProject(p.id)}
+                >
+                    <div className={styles.icon}>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" className="bi bi-file-earmark-fill" viewBox="0 0 16 16">
+                            <path d="M4 0h5.293A1 1 0 0 1 10 .293L13.707 4a1 1 0 0 1 .293.707V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2m5.5 1.5v2a1 1 0 0 0 1 1h2z"/>
+                        </svg>
+                    </div>
+                    <div className={styles.title}>
+                        {p.title}
+                    </div>
+                </div>
+            ))}
+        </div>
+    </>
+}
+
+export default Explorer;

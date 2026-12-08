@@ -1,0 +1,35 @@
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px;
+  color: #17211b;
+  font: 15px Arial, sans-serif;
+}
+
+.page h1 { margin: 0; font-size: 30px; }
+.subtitle { margin: 6px 0 28px; color: #68756c; }
+.section { margin-bottom: 20px; padding: 20px; background: #fff; border: 1px solid #d8dfd8; border-radius: 6px; }
+.section h2 { margin: 0 0 16px; font-size: 19px; }
+.section h3 { margin: 18px 0 8px; font-size: 16px; }
+.sequence { display: flex; gap: 10px; align-items: center; padding: 10px 0; border-bottom: 1px solid #edf0ed; cursor: pointer; }
+.sequence span { flex: 1; }
+.sequence small { color: #68756c; }
+.buttons { display: flex; gap: 8px; margin-top: 14px; }
+.section label:not(.sequence) { display: block; margin: 12px 0; }
+select, button, .newick { box-sizing: border-box; padding: 9px; border: 1px solid #c9d3ca; border-radius: 4px; background: #fff; font: inherit; }
+select { min-width: 130px; margin-left: 8px; }
+button { cursor: pointer; }
+button:hover { border-color: #e06f42; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+.checkbox input { margin-right: 8px; }
+.run { margin-top: 16px; width: 100%; color: #fff; background: #e06f42; border-color: #e06f42; }
+.message { margin-bottom: 0; color: #68756c; }
+pre { max-height: 260px; overflow: auto; padding: 14px; color: #bce7c3; background: #17211b; border-radius: 4px; white-space: pre-wrap; font: 12px monospace; }
+.newick { display: block; width: 100%; min-height: 70px; resize: vertical; font: 12px monospace; }
+.treeBox { margin: 14px 0; overflow: auto; padding: 12px; border: 1px solid #e1e7e1; background: #fbfcfb; }
+.tree { width: 760px; min-height: 180px; font: 12px monospace; }
+.tree line { stroke: #567d60; stroke-width: 1.5; }
+.tree text { fill: #17211b; }
+.tree .length { fill: #9a6b55; font-size: 10px; }
+.tree .support { fill: #d26d48; font-size: 10px; }
+@media (max-width: 600px) { .page { padding: 16px; } .section { padding: 15px; } }

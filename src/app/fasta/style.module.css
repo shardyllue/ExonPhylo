@@ -1,0 +1,45 @@
+.fasta {
+    position: relative;
+    width: 80%;
+    min-height: 80px;
+    height: fit-content;
+    background-color: aqua;
+}
+
+
+.input {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    display: inline-flex;
+}
+
+.select {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: blue;
+}
+
+.selectedgene {
+    position: relative;
+    width: fit-content;
+    height: fit-content;
+    background-color: green;
+    display: inline-flex;
+}
+
+.genid {
+    position: relative;
+    width: fit-content;
+    height: fit-content;
+    background-color: yellow;
+    margin-right: 20px; 
+}
+.genname {
+    position: relative;
+    width: fit-content;
+    height: fit-content;
+    background-color: yellow; 
+}

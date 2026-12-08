@@ -1,0 +1,27 @@
+.explorer {
+    position: relative;
+    width: 30%;
+    background-color: brown;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.project {
+    position: relative;
+    width: 100%;
+    height: auto;
+    background-color: chocolate;
+    display: inline-flex;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.selectedProject {
+    position: relative;
+    width: 100%;
+    height: auto;
+    background-color: yellow;
+    display: inline-flex;
+    padding: 5px;
+    box-sizing: border-box; 
+}

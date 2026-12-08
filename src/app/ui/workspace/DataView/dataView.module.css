@@ -1,0 +1,13 @@
+.dataview {
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    background-color: brown;
+}
+
+.control {
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    background-color: blueviolet;
+}

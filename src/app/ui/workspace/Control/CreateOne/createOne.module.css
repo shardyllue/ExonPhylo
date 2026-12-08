@@ -1,0 +1,13 @@
+.createOne {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background-color: blue;
+}
+
+.input {
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    background-color: red;
+}
